@@ -1,0 +1,3 @@
+# app-ads.txt for Sobrasada Studio games (One Fleet!)
+# Google AdMob
+google.com, pub-5591613428728565, DIRECT, f08c47fec0942fa0
