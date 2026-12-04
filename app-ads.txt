@@ -1,3 +1,6 @@
+OWNERDOMAIN=sobrasadastudio.github.io
 # app-ads.txt for Sobrasada Studio games (One Fleet!)
 # Google AdMob
 google.com, pub-5591613428728565, DIRECT, f08c47fec0942fa0
+# ironSource / LevelPlay
+ironsrc.com, 702715, DIRECT
